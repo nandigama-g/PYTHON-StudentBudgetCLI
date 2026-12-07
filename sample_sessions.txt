@@ -1,0 +1,20 @@
+
+SESSION 1: Budget exceeded
+
+Limit: 180
+Food: 120
+Travel: 80
+Total: 200.00
+Over budget: 20.00
+
+SESSION 2: Exact budget
+
+Limit: 100
+Food: 100
+Total: 100.00
+
+SESSION 3: Empty session
+
+Limit: 500
+Total: 0.00
+Expenses: 0
